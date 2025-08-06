@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <title>Add Employee</title>
+</head>
+<body>
+    <h1>Add Employee</h1>
+    <form th:action="@{/employee/postemp}" method="post">
+        <label>Name:</label>
+        <input type="text" name="name" required /><br/>
+
+        <label>Password:</label>
+        <input type="password" name="password" required /><br/>
+
+        <label>Salary:</label>
+        <input type="number" name="salary" required /><br/>
+
+        <label>Age:</label>
+        <input type="number" name="age" required /><br/>
+
+        <button type="submit">Save</button>
+    </form>
+    <br/>
+    <a href="/employee/">Back to Employee List</a>
+</body>
+</html>

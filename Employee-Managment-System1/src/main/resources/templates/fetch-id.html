@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <title>Employee Details</title>
+	</head>
+<body>
+    <h1>Employee Details</h1>
+    <p>ID: <span th:text="${employee.id}"></span></p>
+    <p>Name: <span th:text="${employee.name}"></span></p>
+    <p>Password: <span th:text="${employee.password}"></span></p>
+    <p>Salary: <span th:text="${employee.salary}"></span></p>
+    <p>Age: <span th:text="${employee.age}"></span></p>
+    
+    <a th:href="@{/employee/edit/{id}(id=${employee.id})}">Edit</a>
+    <form th:action="@{/employee/delete/{id}(id=${employee.id})}" method="post">
+        <input type="hidden" name="_method" value="delete"/>
+        <button type="submit">Delete</button>
+    </form>
+    <br/>
+    <a href="/employee/">Back to Employee List</a>
+</body>
+</html>
